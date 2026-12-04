@@ -2,6 +2,8 @@
 
 `@kwebdoc/react` 的独立仓库：原生 React 编辑器 UI 库 + 演示站 + 测试。
 
+**在线 Demo**：[Vue 版静态演示](https://chairui.github.io/kwebdoc-vue/)（基于同一 `@kwebdoc/core` 内核；React 版演示站可本地 `npm run dev` 启动）
+
 ## 目录结构
 
 ```
