@@ -1,0 +1,35 @@
+{
+  "name": "kwebdoc-react-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React editor UI workspace for kwebdoc (library + demo + regression tests)",
+  "license": "MIT",
+  "author": {
+    "name": "chairui",
+    "email": "10525379@qq.com"
+  },
+  "scripts": {
+    "dev": "npm run dev --prefix apps/demo-react",
+    "build:lib": "npm run build --prefix packages/react",
+    "build:demo": "npm run build --prefix apps/demo-react",
+    "build": "npm run build:lib && npm run build:demo",
+    "test": "node tests/test-react-smoke.mjs",
+    "test:integration": "node tests/test-integration-url.mjs",
+    "test:readonly": "node tests/test-react-readonly-config.mjs",
+    "test:visual": "node tests/test-react-visual.mjs",
+    "test:menu-selection": "node tests/test-react-menu-selection.mjs",
+    "changeset": "changeset",
+    "release": "npm run build:lib && changeset publish",
+    "test:ui-parity": "node tests/test-react-ui-parity.mjs",
+    "test:hot-at-frost": "node tests/test-docx-hot-at-frost.mjs",
+    "test:superscript": "node tests/test-superscript-subscript.mjs",
+    "test:hf-divider": "node tests/test-hf-divider-default.mjs",
+    "test:table-menu": "node tests/test-react-table-menu-parity.mjs",
+    "test:floating-scroll": "node tests/test-react-floating-menu-scroll.mjs"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.0",
+    "@types/node": "^26.0.0",
+    "playwright-core": "^1.65.1"
+  }
+}

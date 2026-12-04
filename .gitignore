@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.local
+
+# 2026-11-29：demo 构建产物由 dist-react/ 更名为 dist/（已并入上面的 dist/ 规则）
+# 浏览器测试截图产物：原 scripts/ 已并入 tests/scripts/，shot() 统一输出到后者；
+# tests/fixtures/ 是测试素材，需保留
+tests/scripts/
+playwright-report/
+test-results/
+coverage/
+
+# 本地版本管理用，不发布到仓库
+.changeset/

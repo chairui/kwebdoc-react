@@ -1,0 +1,53 @@
+{
+  "name": "@kwebdoc/react",
+  "version": "0.1.0",
+  "description": "React 编辑器组件 —— 基于 @kwebdoc/core 的原生 React UI",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@kwebdoc/core": ">=0.1.0",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@kwebdoc/core": "file:../../../kwebdoc-core",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "vite": "^8.4.0",
+    "typescript": "^5.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chairui/kwebdoc-react.git"
+  },
+  "homepage": "https://github.com/chairui/kwebdoc-react#readme",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "chairui",
+    "email": "10525379@qq.com"
+  }
+}
