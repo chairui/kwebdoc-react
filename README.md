@@ -1,3 +1,5 @@
+<p align="center"><b>简体中文</b> · <a href="https://github.com/chairui/kwebdoc-react/blob/main/README.en.md">English</a></p>
+
 # kwebdoc-react
 
 `@kwebdoc/react` 的独立仓库：原生 React 编辑器 UI 库 + 演示站 + 测试。

@@ -1,3 +1,5 @@
+<p align="center"><b>简体中文</b> · <a href="https://github.com/chairui/kwebdoc-react/blob/main/packages/react/README.en.md">English</a></p>
+
 # @kwebdoc/react
 
 基于 [`@kwebdoc/core`](https://github.com/chairui/kwebdoc-core) 的**原生** React 编辑器组件（React 18+）。不依赖 Vue runtime，React 用户不会打包额外框架。
